@@ -56,7 +56,7 @@ class FtpServerActivity : AppCompatActivity() {
                                 cmd.startsWith("USER") -> writer.println("331 OK")
                                 cmd.startsWith("PASS") -> writer.println("230 Logged in")
                                 cmd.startsWith("SYST") -> writer.println("215 UNIX Type: L8")
-                                cmd.startsWith("PWD") -> writer.println("257 "${Environment.getExternalStorageDirectory().absolutePath}"")
+                                cmd.startsWith("PWD") -> writer.println("257 " + Environment.getExternalStorageDirectory().absolutePath)
                                 cmd.startsWith("QUIT") -> { writer.println("221 Bye"); break }
                                 else -> writer.println("502 Command not implemented")
                             }
