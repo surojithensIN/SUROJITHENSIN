@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_search"
+        android:title="Search"
+        android:icon="@android:drawable/ic_menu_search"
+        app:showAsAction="ifRoom|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+    <item
+        android:id="@+id/action_view_toggle"
+        android:title="Grid / List View"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_sort"
+        android:title="Sort By"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_hidden"
+        android:title="Show Hidden Files"
+        android:checkable="true"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_new_folder"
+        android:title="New Folder"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_new_file"
+        android:title="New File"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_vault"
+        android:title="Locked Vault (Unlock)"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_recycle_bin"
+        android:title="Recycle Bin"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_app_manager"
+        android:title="App Manager"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_analyzer"
+        android:title="Storage Analyzer"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_ftp"
+        android:title="Wi-Fi / FTP Share"
+        app:showAsAction="never" />
+</menu>
